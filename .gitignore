@@ -17,3 +17,9 @@ chapter2/directory_on_my_pc/
 
 # Obisidian files
 .obsidian
+
+# Projects folder
+projects/
+
+# Trainer checkpoints
+chapter3/test-trainer/
