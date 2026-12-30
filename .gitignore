@@ -23,3 +23,7 @@ projects/
 
 # Trainer checkpoints
 chapter3/test-trainer/
+chapter3/ModernBERT-code-classifier/
+
+# Weights & Biases logs
+wandb/
